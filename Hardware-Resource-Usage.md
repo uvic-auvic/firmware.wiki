@@ -12,3 +12,19 @@
 * DMA Stream1 Channel3(Can switch to Channel5) for UART RX
 
 ## Motor Controller Hardware Resource Usage
+
+### RPM Feedback 
+* Motor 1 - DMA1 Stream4 Channel6
+* Motor 2 - DMA1 Stream0 Channel6
+* Motor 3 - DMA2 Stream4 Channel6
+* Motor 4 - DMA2 Stream2 Channel6
+* Motor 5 - DMA1 Stream7 Channel2
+* Motor 6 - DMA1 Stream3 Channel2
+* Motor 7 - DMA1 Stream5 Channel5
+* Motor 8 - DMA1 Stream2 Channel5
+
+### UART
+* USART1
+* GPIO PB7(RX) and PB6(TX)
+* DMA2 Stream7 Channel4 for TX
+* DMA2 Stream5 Channel4 for RX
