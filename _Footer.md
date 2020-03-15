@@ -1,3 +1,3 @@
-Bootloader_STM32F4
+AUVIC Firmware
 
 Website: [AUVIC](http://www.auvic.ca)
