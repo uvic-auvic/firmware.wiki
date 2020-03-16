@@ -28,3 +28,9 @@
 * GPIO PB7(RX) and PB6(TX)
 * DMA2 Stream7 Channel4 for TX
 * DMA2 Stream5 Channel4 for RX
+
+## Hydrophones Hardware Resource Usage
+
+## Torpedo Board Hardware Resource Usage
+
+## LCD Board Hardware Resource Usage
