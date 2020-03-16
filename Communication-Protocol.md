@@ -7,11 +7,16 @@ Each board has data messages it transmits that contain data consumed mainly by t
 
 
 ## Power Board Messages
-
+### TX
 | Message | Description |Type | Receivers |
 |:--------|:------------|:-----|:----------|
-|PB_REQUEST| Sent to the Power Board to request one of its data messages|Data Request| N/A | 
 |RID      |String containing a short name for the board. Always set to "PWR_BRD"|Data | Jetson |
 |EXT_PRESSURE|Measurement from the external pressure sensor|Data |Jetson |
-|POWER_ENABLE| Controls power to the subsystems supplied by the Power board| Command | N/A |
+
+### RX
+
+| Message | Description |Type |
+|:--------|:------------|:-----|
+|PB_REQUEST| Sent to the Power Board to request one of its data messages|Data Request|
+|POWER_ENABLE| Controls power to the subsystems supplied by the Power board| Command |
 
