@@ -1,4 +1,10 @@
-## Power Board Hardware Resource Usage
+## Power Board 2 Hardware Resource Usage
+
+### Debug Port
+* USART6
+* GPIO PA11 and PA12
+
+## Power Board 1 Hardware Resource Usage
 
 ### Analog Sensors
 * ADC1 Channel0 to Channel5
@@ -11,7 +17,7 @@
 * DMA Stream1 Channel2(Can switch to Channel4) for UART TX
 * DMA Stream1 Channel3(Can switch to Channel5) for UART RX
 
-## Motor Controller Hardware Resource Usage
+## Motor Controller 2 Hardware Resource Usage
 
 ### RPM Feedback 
 * Motor 1 - DMA1 Stream4 Channel6
