@@ -4,6 +4,10 @@
 * USART6
 * GPIO PA11 and PA12
 
+### I2C
+* I2C2
+* GPIO PF0 (SDA) and PF1 (SCL)
+
 ## Power Board 1 Hardware Resource Usage
 
 ### Analog Sensors
